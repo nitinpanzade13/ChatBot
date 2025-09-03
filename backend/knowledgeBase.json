@@ -1,0 +1,13 @@
+{
+  "intro": "This is a chatbot for your ecommerce site.",
+  "faq": [
+    {
+      "question": "What is your return policy?",
+      "answer": "You can return items within 7 days of purchase."
+    },
+    {
+      "question": "Do you offer free shipping?",
+      "answer": "Yes, free shipping is available on orders over ₹1000."
+    }
+  ]
+}
